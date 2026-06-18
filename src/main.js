@@ -116,7 +116,7 @@ function weekFn(n) {
     case 4:
       return 'Четвер'
     case 5:
-      return 'П\'ятниця'
+      return "П'ятниця"
     case 6:
       return 'Субота'
     case 7:
